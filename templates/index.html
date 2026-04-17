@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>任务管理器</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <main class="container">
+    <h1>任务管理器</h1>
+
+    <form id="add-form">
+      <div class="grid">
+        <input id="title" name="title" type="text" placeholder="要做什么？" required />
+        <input id="due_date" name="due_date" type="date" />
+        <button type="submit">添加</button>
+      </div>
+    </form>
+
+    <section>
+      <div class="filter-bar">
+        <label><input type="radio" name="filter" value="all" checked /> 全部</label>
+        <label><input type="radio" name="filter" value="active" /> 未完成</label>
+        <label><input type="radio" name="filter" value="done" /> 已完成</label>
+      </div>
+      <ul id="task-list"></ul>
+      <p id="empty" class="muted" hidden>暂无任务</p>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
