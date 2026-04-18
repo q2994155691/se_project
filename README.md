@@ -201,3 +201,9 @@ The project follows **agile Scrum** with two sprints.
 | Frontend framework | React / Vue / vanilla | Vanilla JS | Lowest learning & build cost |
 | Concurrency safety | None vs. lock | `threading.Lock` + atomic write | Prevents data races under Flask threading |
 # se_project
+
+## Demo (YouTube URL)
+
+[Click to watch the demo video]https://youtu.be/wv1QV9cteaw
+
+
